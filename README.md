@@ -5,7 +5,7 @@ A full-stack Website Analyzer that analyzes any webpage and provides SEO and tec
 ## 🌐 Live Demo
 
 **Frontend (Vercel):**
-[https://YOUR-VERCEL-URL.vercel.app](https://page-pulse-website-analyzer.vercel.app/)
+https://page-pulse-website-analyzer.vercel.app/
 
 **Backend (Render):**
 https://page-pulse-api-7izn.onrender.com
